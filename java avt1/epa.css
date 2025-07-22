@@ -1,0 +1,20 @@
+#padre{
+display: flex ;
+flex-direction: column;
+align-items:center;
+}
+.cajas{
+width: 200px;
+height: 200px;
+border: solid gray 3px;
+font-size: 20px;
+}
+#caja1{
+background-color: aqua;
+}
+#caja2{
+background-color: blueviolet;
+}
+#caja3{
+background-color: palevioletred;
+}

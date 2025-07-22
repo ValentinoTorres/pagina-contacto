@@ -1,0 +1,25 @@
+*{
+    box-sizing: border-box ;
+}
+
+#productos{
+    margin-left: 90px;
+    display: inline-block;
+    border: solid rgb(255, 0, 0) 10px;
+    text-align: center;
+    border-radius: 10%;
+}
+#presentacion{
+    text-align: center;
+    border: solid rgba(75, 66, 66, 0.541) 10px;
+}
+#super{
+    border: solid rgb(75, 66, 66, 0.541) 10px;
+    margin-top: 30px
+}
+#fondo{
+    background-color: rgb(177, 176, 176);
+}
+#circulo{
+    border-radius: 10%;
+}

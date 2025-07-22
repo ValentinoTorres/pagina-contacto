@@ -1,0 +1,16 @@
+
+#logo {
+    background-color: rgb(75, 72, 72);
+     text-align: center;
+}
+
+h1.texto{
+    background-color: gray;
+    color:rgb(81, 63, 163);
+    font-size: 40px;
+}
+#pie{
+    background-color: rgba(52, 52, 241, 0.877);
+    font-size: 40px;
+    text-align: center;
+}

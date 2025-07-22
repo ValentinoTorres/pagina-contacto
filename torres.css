@@ -1,0 +1,14 @@
+#cacao{
+    margin: 30px;
+    padding: 20px;
+    box-sizing: border-box;
+    border: solid rgba(158, 15, 15, 0.493) 2px;
+}
+#datos{
+    border: solid rgba(251, 21, 21, 0.36) 2px;
+    width: 200;
+    height: 300;
+    margin: 30px;
+    padding: 20px;
+    box-sizing: border-box;
+}
